@@ -5,4 +5,7 @@
 [node name="Label" type="Label" parent="." unique_id=1134583202]
 offset_right = 689.0
 offset_bottom = 260.0
-text = "hello"
+text = "hello
+
+
+哈哈哈哈"
