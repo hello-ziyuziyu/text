@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://djeb0cuoeaeet"]
+
+[node name="Node2D" type="Node2D" unique_id=2086910812]
+
+[node name="Label" type="Label" parent="." unique_id=1134583202]
+offset_right = 689.0
+offset_bottom = 260.0
+text = "hello"
